@@ -1985,7 +1985,7 @@ local freetype_target = {
 ---This option will only be respected if the `italic` option is `nil`.
 ---
 ---@field style? FontStyle
----@field weight? FontWeight
+---@field weight? FontWeight|integer
 
 ---Argument type for `Wezterm.font()` and `Wezterm.font_with_fallback()`.
 ---@class FontFamilyAttributes: FontAttributesBase
